@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pozzi\\source\\repos\\LR6.1IT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D2E0EBC-B594-4AE9-8171-6E68C924861D}|LR6.1IT\\LR6.1IT.vcxproj|C:\\Users\\pozzi\\source\\repos\\LR6.1IT\\LR6.1IT\\LR6.1IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9D2E0EBC-B594-4AE9-8171-6E68C924861D}|LR6.1IT\\LR6.1IT.vcxproj|solutionrelative:LR6.1IT\\LR6.1IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\pozzi\\source\\repos\\LR6.1IT\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\pozzi\\source\\repos\\LR6.1IT\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\pozzi\\source\\repos\\LR6.1IT\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-21T09:06:32.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LR6.1IT.cpp",
+              "DocumentMoniker": "C:\\Users\\pozzi\\source\\repos\\LR6.1IT\\LR6.1IT\\LR6.1IT.cpp",
+              "RelativeDocumentMoniker": "LR6.1IT\\LR6.1IT.cpp",
+              "ToolTip": "C:\\Users\\pozzi\\source\\repos\\LR6.1IT\\LR6.1IT\\LR6.1IT.cpp",
+              "RelativeToolTip": "LR6.1IT\\LR6.1IT.cpp",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-21T08:30:32.925Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
