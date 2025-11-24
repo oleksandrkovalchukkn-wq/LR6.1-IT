@@ -5,11 +5,11 @@
 
 using namespace std;
 
-void Create(int* r, int size, int Low, int High);   // створення масиву
-void Print(int* r, int size);                       // виведення масиву
-int Count(int* r, int size);                        // підрахунок кількості елементів
-int Sum(int* r, int size);                          // підрахунок суми елементів
-void ZeroElements(int* r, int size);                // заміна на нуль
+void Create(int* r, int size, int Low, int High);
+void Print(int* r, int size);
+int Count(int* r, int size);
+int Sum(int* r, int size);
+void ZeroElements(int* r, int size);
 
 int main()
 {
@@ -21,32 +21,24 @@ int main()
     int Low = 3;
     int High = 92;
 
-    // формування масиву
     Create(r, k, Low, High);
 
-    // виведення
-    cout << "Original Array:" << endl;
+    cout << "Array:" << endl;
     Print(r, k);
 
-    // обчислення кількості та суми
     int count = Count(r, k);
     int sum = Sum(r, k);
 
-    // заміна елементів нулями
     ZeroElements(r, k);
 
-    // виведення результатів
     cout << "Count = " << count << endl;
     cout << "Sum   = " << sum << endl;
-
-    // виведення модифікованого масиву
     cout << "Modified Array:" << endl;
     Print(r, k);
 
     return 0;
 }
 
-// створення масиву
 void Create(int* r, int size, int Low, int High)
 {
     for (int i = 0; i < size; i++)
@@ -55,7 +47,6 @@ void Create(int* r, int size, int Low, int High)
     }
 }
 
-// виведення масиву
 void Print(int* r, int size)
 {
     for (int i = 0; i < size; i++)
@@ -65,14 +56,12 @@ void Print(int* r, int size)
     cout << endl;
 }
 
-// підрахунок кількості елементів
 int Count(int* r, int size)
 {
     int count = 0;
     for (int i = 0; i < size; i++)
     {
-        // парні та індекс не кратний 7
-        if (r[i] % 2 == 0 && i % 7 != 0)
+        if ((r[i] / 2) * 2 == r[i] && (i / 7) * 7 != i)
         {
             count++;
         }
@@ -80,13 +69,12 @@ int Count(int* r, int size)
     return count;
 }
 
-// підрахунок суми елементів
 int Sum(int* r, int size)
 {
     int sum = 0;
     for (int i = 0; i < size; i++)
     {
-        if (r[i] % 2 == 0 && i % 7 != 0)
+        if ((r[i] / 2) * 2 == r[i] && (i / 7) * 7 != i)
         {
             sum += r[i];
         }
@@ -94,12 +82,11 @@ int Sum(int* r, int size)
     return sum;
 }
 
-// заміна на нуль
 void ZeroElements(int* r, int size)
 {
     for (int i = 0; i < size; i++)
     {
-        if (r[i] % 2 == 0 && i % 7 != 0)
+        if ((r[i] / 2) * 2 == r[i] && (i / 7) * 7 != i)
         {
             r[i] = 0;
         }
